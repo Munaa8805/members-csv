@@ -9,7 +9,7 @@ description = "Read member records (first/last names and more) from CSV files, a
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.9"
-authors = [{ name = "YOUR NAME" }]
+authors = [{ name = "Munaa8805" }]
 keywords = ["csv", "members", "parser"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -28,9 +28,9 @@ dev = ["pytest>=7", "pytest-cov", "ruff", "mypy"]
 members-csv = "members_csv.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/members-csv"
-Issues = "https://github.com/YOUR_USERNAME/members-csv/issues"
-Changelog = "https://github.com/YOUR_USERNAME/members-csv/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/Munaa8805/members-csv"
+Issues = "https://github.com/Munaa8805/members-csv/issues"
+Changelog = "https://github.com/Munaa8805/members-csv/blob/main/CHANGELOG.md"
 
 [tool.hatch.version]
 path = "src/members_csv/__init__.py"

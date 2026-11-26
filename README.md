@@ -1,6 +1,6 @@
 # members-csv
 
-[![CI](https://github.com/YOUR_USERNAME/members-csv/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/members-csv/actions/workflows/ci.yml)
+[![CI](https://github.com/Munaa8805/members-csv/actions/workflows/ci.yml/badge.svg)](https://github.com/Munaa8805/members-csv/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -20,23 +20,23 @@ Requires Python 3.9 or newer.
 
 ```bash
 # Latest from GitHub
-pip install git+https://github.com/YOUR_USERNAME/members-csv.git
+pip install git+https://github.com/Munaa8805/members-csv.git
 
 # A specific release (recommended for applications)
-pip install git+https://github.com/YOUR_USERNAME/members-csv.git@v0.1.0
+pip install git+https://github.com/Munaa8805/members-csv.git@v0.1.0
 ```
 
 In `requirements.txt`:
 
 ```text
-members-csv @ git+https://github.com/YOUR_USERNAME/members-csv.git@v0.1.0
+members-csv @ git+https://github.com/Munaa8805/members-csv.git@v0.1.0
 ```
 
 In another project's `pyproject.toml`:
 
 ```toml
 dependencies = [
-    "members-csv @ git+https://github.com/YOUR_USERNAME/members-csv.git@v0.1.0",
+    "members-csv @ git+https://github.com/Munaa8805/members-csv.git@v0.1.0",
 ]
 ```
 
@@ -240,7 +240,7 @@ by_id = {m.id: m for m in read_members("members.csv")}
 ## Development
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/members-csv.git
+git clone https://github.com/Munaa8805/members-csv.git
 cd members-csv
 python3 -m venv venv && source venv/bin/activate
 pip install --upgrade pip
